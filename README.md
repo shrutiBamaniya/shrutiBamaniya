@@ -3,12 +3,12 @@
 <h1 align="center">Hi 👋, I'm Shruti Bamaniya</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Aspiring+Web+Developer;HTML+%7C+CSS+%7C+JavaScript+%7C+PHP+%7C+MySQL;Building+Real-World+Projects" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Aspiring+Web+Developer;HTML+%7C+CSS+%7C+JavaScript+%7C+PHP+%7C+MySQL;Building+Creative+Projects" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=https://github.com/shrutiBamaniya&label=Profile+Views&color=2f81f7&style=flat" alt="Profile views" />
-  <a href="https://github.com/https://github.com/shrutiBamaniya?tab=followers"><img src="https://img.shields.io/github/followers/https://github.com/shrutiBamaniya?style=flat&logo=github&color=2f81f7" alt="Followers" /></a>
+  <img src="https://komarev.com/ghpvc/?username=shrutiBamaniya&label=Profile+Views&color=2f81f7&style=flat" alt="Profile views" />
+  <a href="https://github.com/https://github.com/shrutiBamaniya?tab=followers"><img src="https://img.shields.io/github/followers/shrutiBamaniya?style=flat&logo=github&color=2f81f7" alt="Followers" /></a>
 </p>
 
 ---
@@ -49,7 +49,7 @@
 
 | Project | Description | Tech |
 | ------- | ----------- | ---- |
-| [website-project](https://shrutibamaniya.github.io/website-project/) |carrer hub website | HTML, CSS, javascript, Email.js |
+| [website-project](https://shrutibamaniya.github.io/website-project/) |Carrer Hub website | HTML, CSS, javascript, Email.js |
 
 
 
