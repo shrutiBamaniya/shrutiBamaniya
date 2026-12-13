@@ -33,15 +33,15 @@
 
 <!-- ## 📊 GitHub Stats
 
-<!-- <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=jiyabasera9-dot&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jiyabasera9-dot&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p> -->
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=shrutiBamaniya&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shrutiBamaniya&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p> 
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=https://github.com/shrutiBamaniya&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com/?user=shrutiBamaniya&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
- -->
+ 
 
 ---
 
