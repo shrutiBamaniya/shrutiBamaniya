@@ -49,8 +49,7 @@
 
 | Project | Description | Tech |
 | ------- | ----------- | ---- |
-| [website-project
-](https://shrutibamaniya.github.io/website-project/) |carrer hub website | HTML, CSS, javascript, Email.js |
+| [website-project](https://shrutibamaniya.github.io/website-project/) |carrer hub website | HTML, CSS, javascript, Email.js |
 
 
 
